@@ -1,4 +1,8 @@
 # ART BIZ
+
+View the deployed site on render: 
+https://artbiz-er1y.onrender.com/
+
 ![Logotype](/static/images/ArtBizLogo.png)<br>
 Art Biz is a fictitious B2B art consulting and event booking platform, created as part of the Full Stack Software Development program at Code Institute.
 
