@@ -177,10 +177,14 @@ All features, forms, and user permissions were manually tested across desktop an
 | Events | ![Events W3C validation](https://res.cloudinary.com/dj9sie6nl/image/upload/v1796473907/w3_4_ccva8q.jpg) |
 | Artists | ![Artists W3C validation](https://res.cloudinary.com/dj9sie6nl/image/upload/v1796473906/W3_3_xzvqsz.jpg) |
 
+#### CSS  (Validated via W3C Jigsaw CSS Validator)
+
+| Page | Validation Result |
+| :--- | :--- |
+| Landing Page | ![Landing W3C Jigsaw CSS Validator](https://res.cloudinary.com/dj9sie6nl/image/upload/v1796474986/W3CSS_ifi4wz.jpg) |
 
 
 
-* **CSS:** Validated via W3C Jigsaw CSS Validator — *"No error found."*
 * **Python (PEP8):** Checked via CI Python Linter — *"All clear, no errors found."*
 * **Google PageSpeed Insights (powered by Lighthouse)Lighthouse:** was used to evaluate performance, accessibility, best practices, and SEO on the live Render deployment, ensuring accurate, consistent results unaffected by local browser extensions or cached sessions."
 * **JSHint / ESLint:**  *"No error found."*
