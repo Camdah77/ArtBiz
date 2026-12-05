@@ -39,13 +39,15 @@ body {
 
 /* Center and cover hero image */
 .hero-image {
-    height: 100%;
+    background-size: cover;        
+    background-position: center;   
+    background-repeat: no-repeat; 
     width: 100%;
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    padding-top: 800px;
+    height: 60vh;                 
+    min-height: 300px;             
+    max-height: 600px;            
 }
+
 
 /* Landing page checkerboard & full-width container */
 .container-fluid {
@@ -263,3 +265,8 @@ body {
     margin-top: 8px;
     font-style: italic;
 }
+@media (max-width: 768px) {
+    .hero-image {
+        height: 40vh;
+        min-height: 250px;
+    }}
