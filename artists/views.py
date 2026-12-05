@@ -3,10 +3,11 @@ from django.contrib import messages
 from .forms import NewArtistForm
 from .models import Artist
 
+
 def artist_list(request):
     artists = Artist.objects.all()
-    
     return render(request, 'artists/artist_list.html', {'artists': artists})
+
 
 def home_view(request):
     if request.method == 'POST':
@@ -15,7 +16,8 @@ def home_view(request):
             form.save()
             messages.success(
                 request,
-                "Thank you for your application! We will review your portfolio and be in touch soon."
+                "Thank you for your application! We will review your "
+                "portfolio and be in touch soon."
             )
             return redirect('home')
     else:
