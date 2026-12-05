@@ -116,7 +116,7 @@ Dynamically adapts based on authentication state—displaying *Sign Up* and *Sig
 
 #### Landing Page 
 Features a full-width hero section introducing Art Biz's corporate value proposition, curated artwork previews, and clear call-to-action buttons.
-![Landingpage](https://res.cloudinary.com/dj9sie6nl/image/upload/Landing_site_saadcp.jpg)
+![Landingpage](https://res.cloudinary.com/dj9sie6nl/image/upload/v1794666847/Landing_site_saadcp.jpg)
 
 
 #### Artists & Services Pages
