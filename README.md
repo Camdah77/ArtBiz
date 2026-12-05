@@ -188,21 +188,18 @@ All features, forms, and user permissions were manually tested across desktop an
 | App | File | Result |
 | :--- | :--- | :---|
 | Artists | admin |  |
-| Artists | apps |  |
 | Artists | forms |  |
 | Artists | models |  |
 | Artists | tests |  |
 | Artists | urls |  |
 | Artists | views |  |
 | Bookings | admin |  |
-| Bookings | apps |  |
 | Bookings | forms |  |
 | Bookings | models |  |
 | Bookings | tests |  |
 | Bookings | urls |  |
 | Bookings | views |  |
 | Subscriptions | admin |  |
-| Subscriptions | apps |  |
 | Subscriptions | forms |  |
 | Subscriptions | models |  |
 | Subscriptions | tests |  |
