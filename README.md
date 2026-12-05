@@ -23,7 +23,7 @@ Art Biz is a fictitious B2B art consulting and event booking platform, created a
   + [Manual & CRUD Testing](#manual--crud-testing)
   + [Validator Testing](#validator-testing)
   + [JavaScript Testing](#javascript-testing)
-  + [Unfixed Bugs](#unfixed-bugs)
+  + [Unfixed Bugs & Known Limitations](#unfixed-bugs--known-limitations)
 + [Technologies Used](#technologies-used)
   + [Main Languages Used](#main-languages-used)
   + [Frameworks, Libraries & Programs Used](#frameworks-libraries-programs-used)
@@ -178,11 +178,14 @@ All features, forms, and user permissions were manually tested across desktop an
 As the project relies on Bootstrap 5's built-in JavaScript bundle rather than extensive custom scripts, JavaScript functionality was manually tested across Chrome, Firefox, and Safari:
 
 
-### Unfixed Bugs
-There are no known unfixed bugs at the time of submission.
- ![Test](https://res.cloudinary.com/dj9sie6nl/image/upload/c_auto,h_400,w_400/booking_changes_f0l16e.jpg) 
- ![Test & solutions](https://res.cloudinary.com/dj9sie6nl/image/upload/c_auto,h_400,w_400/test2_xnq866.jpg) 
- ![Text ](https://res.cloudinary.com/dj9sie6nl/image/upload/c_auto,h_400,w_400/test3_ukrnxi.jpg) 
+### Unfixed Bugs & Known Limitations
+
+
+* **Email Verification on Render:
+Because Render’s free web services block outbound SMTP ports (ports 25, 465, and 587) to prevent spam, automated verification emails cannot be sent to new users in the deployed environment. To ensure a smooth registration flow without server timeouts, email verification is set to optional and emails are routed to Django's console backend (`console.EmailBackend`).
+ ![Test](https://res.cloudinary.com/dj9sie6nl/image/upload/booking_changes_f0l16e.jpg) 
+ ![Test & solutions](https://res.cloudinary.com/dj9sie6nl/image/upload/test2_xnq866.jpg) 
+ ![Text ](https://res.cloudinary.com/dj9sie6nl/image/uploadtest3_ukrnxi.jpg) 
   
 ## Technologies Used
 
