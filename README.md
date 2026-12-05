@@ -81,8 +81,9 @@ The application is built on a relational database architecture (**PostgreSQL** i
 Wireframes were created during the planning phase to establish layout hierarchy and responsive behavior across viewports.
 
 # Wireframes
-|	Landingpage	|	![Landingpage](https://res.cloudinary.com/dj9sie6nl/image/upload/WF_LANDING_rjnj49.jpg) |
+|	Page	|	Wireframe |
 | :--- | :--- |
+|	Landingpage	|	![Landingpage](https://res.cloudinary.com/dj9sie6nl/image/upload/WF_LANDING_rjnj49.jpg) |
 |	Our Service	|	![Our Service](https://res.cloudinary.com/dj9sie6nl/image/upload/WF_Service_z0zzbj.jpg) |
 |	Events!	|	![Events](https://res.cloudinary.com/dj9sie6nl/image/upload/WF_events_gjrofn.jpg) |
 |	Artists	|	![Artists](https://res.cloudinary.com/dj9sie6nl/image/upload/WF_ARTISTS_lieecv.jpg) |
@@ -166,7 +167,19 @@ All features, forms, and user permissions were manually tested across desktop an
 | **Responsive Design** | Test layout on mobile (375px), tablet (768px), and desktop (1440px) via Chrome DevTools | Expected: No horizontal overflow, readable text, functional navbar | Pass |
 
 ### Validator Testing
-* **HTML:** Validated via W3C Markup Validator — *"Document checking complete. No errors or warnings to show."*
+
+#### HTML (Validated via W3C Markup Validator)
+
+| Page | Validation Result |
+| :--- | :--- |
+| Landing Page | ![Landing Page W3C validation](https://res.cloudinary.com/dj9sie6nl/image/upload/v1796473910/W3_1_y1rmps.jpg) |
+| Our Service | ![Our Service W3C validation](https://res.cloudinary.com/dj9sie6nl/image/upload/v1796473912/w3_2_mzr9bg.jpg) |
+| Events | ![Events W3C validation](https://res.cloudinary.com/dj9sie6nl/image/upload/v1796473907/w3_4_ccva8q.jpg) |
+| Artists | ![Artists W3C validation](https://res.cloudinary.com/dj9sie6nl/image/upload/v1796473906/W3_3_xzvqsz.jpg) |
+
+
+
+
 * **CSS:** Validated via W3C Jigsaw CSS Validator — *"No error found."*
 * **Python (PEP8):** Checked via CI Python Linter — *"All clear, no errors found."*
 * **Google PageSpeed Insights (powered by Lighthouse)Lighthouse:** was used to evaluate performance, accessibility, best practices, and SEO on the live Render deployment, ensuring accurate, consistent results unaffected by local browser extensions or cached sessions."
