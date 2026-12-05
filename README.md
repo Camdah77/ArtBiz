@@ -183,7 +183,31 @@ All features, forms, and user permissions were manually tested across desktop an
 | :--- | :--- |
 | Landing Page | ![Landing W3C Jigsaw CSS Validator](https://res.cloudinary.com/dj9sie6nl/image/upload/v1796474986/W3CSS_ifi4wz.jpg) |
 
+#### Python (Validated via CI Python Linter)
 
+| App | File | Result |
+| :--- | :--- | :---|
+| Artists | admin |  |
+| Artists | apps |  |
+| Artists | forms |  |
+| Artists | models |  |
+| Artists | tests |  |
+| Artists | urls |  |
+| Artists | views |  |
+| Bookings | admin |  |
+| Bookings | apps |  |
+| Bookings | forms |  |
+| Bookings | models |  |
+| Bookings | tests |  |
+| Bookings | urls |  |
+| Bookings | views |  |
+| Subscriptions | admin |  |
+| Subscriptions | apps |  |
+| Subscriptions | forms |  |
+| Subscriptions | models |  |
+| Subscriptions | tests |  |
+| Subscriptions | urls |  |
+| Subscriptions | views |  |
 
 * **Python (PEP8):** Checked via CI Python Linter — *"All clear, no errors found."*
 * **Google PageSpeed Insights (powered by Lighthouse)Lighthouse:** was used to evaluate performance, accessibility, best practices, and SEO on the live Render deployment, ensuring accurate, consistent results unaffected by local browser extensions or cached sessions."
