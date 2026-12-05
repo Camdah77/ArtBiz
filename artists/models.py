@@ -1,14 +1,24 @@
 from django.db import models
 
+
 class Artist(models.Model):
     artist_name = models.CharField(max_length=100)
-    image_profile = models.URLField(max_length=500, blank=True, verbose_name="Profile image (Cloudinary-länk)")
-    image_art = models.URLField(max_length=500, blank=True, verbose_name="Environment image (Cloudinary-länk)")
+    image_profile = models.URLField(
+        max_length=500,
+        blank=True,
+        verbose_name="Profile image (Cloudinary link)"
+    )
+    image_art = models.URLField(
+        max_length=500,
+        blank=True,
+        verbose_name="Environment image (Cloudinary link)"
+    )
     description = models.TextField(blank=True, verbose_name="Description")
     exhibitions = models.TextField(blank=True, verbose_name="Exhibitions")
-        
+
     def __str__(self):
         return self.artist_name
+
 
 class ArtistApplication(models.Model):
     your_name = models.CharField(max_length=100)

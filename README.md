@@ -187,8 +187,8 @@ All features, forms, and user permissions were manually tested across desktop an
 
 | App | File | Result |
 | :--- | :--- | :---|
-| Artists | admin |  |
-| Artists | forms |  |
+| Artists | admin | y |
+| Artists | forms | y |
 | Artists | models |  |
 | Artists | tests |  |
 | Artists | urls |  |
