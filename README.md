@@ -61,39 +61,39 @@ Art Biz operates on a **B2B (Business-to-Business)** model, offering corporate a
 ### Agile Methodology & User Stories
 This project was developed using **Agile principles** via GitHub Projects (Kanban board) to plan, prioritize, and track user stories across sprints.
 * **MoSCoW Prioritization** was applied to categorize features into *Must Have*, *Should Have*, *Could Have*, and *Won't Have* to ensure a functional Minimum Viable Product (MVP) before adding enhancements.
-![Agile](https://res.cloudinary.com/dj9sie6nl/image/upload//c_auto,h_300,w_300/agile_project_github_tzs22w.jpgg)
+![Agile](https://res.cloudinary.com/dj9sie6nl/image/upload/agile_project_github_tzs22w.jpgg)
 
 ## Data Models & Database Architecture
 
 The application is built on a relational database architecture (**PostgreSQL** in production, **SQLite** during local development) structured into three modular Django apps (`booking`, `artists`, and `subscriptions`). This separation of concerns ensures scalability and prevents namespace collisions as the platform grows with more artists and corporate contracts. 
-![MVC Framework ](https://res.cloudinary.com/dj9sie6nl/image/upload/c_auto,h_300,w_300/MVC_rjlqsc.jpg)
+![MVC Framework ](https://res.cloudinary.com/dj9sie6nl/image/upload/MVC_rjlqsc.jpg)
 
 ### Key Models & Relationships
 * **User & UserProfile (`subscriptions` app):** Extends Django's built-in `User` model (`first_name`, `last_name`, `email`) via a **One-to-One relationship (`OneToOneField`)** to store B2B-specific data such as `company_name`.
 * **Service (`booking` app):** Stores the different corporate art services and events available for booking (title, description, service type, capacity/pricing).
 * **Booking (`booking` app):** Connects a `User` and a `Service` via **Foreign Keys (`ForeignKey`)**, recording `booking_date`, `number_of_participants`, `notes`, and `status` (*Pending*, *Confirmed*, *Cancelled*).
 * **Artist (`artists` app):** Manages the portfolio and biographical details of represented artists.
-![Planning realtionsship & database](https://res.cloudinary.com/dj9sie6nl/image/upload/c_auto,h_300,w_300/models_planning_ed5dm4.jpg)
-![Overwiew adminpanel databases](https://res.cloudinary.com/dj9sie6nl/image/upload/c_auto,h_300,w_300/django_admin_cubsr1.jpg)
-![Relations between databases](https://res.cloudinary.com/dj9sie6nl/image/upload//c_auto,h_300,w_300/sql_rqassl.jpg)
+![Planning realtionsship & database](https://res.cloudinary.com/dj9sie6nl/image/upload/models_planning_ed5dm4.jpg)
+![Overwiew adminpanel databases](https://res.cloudinary.com/dj9sie6nl/image/upload/django_admin_cubsr1.jpg)
+![Relations between databases](https://res.cloudinary.com/dj9sie6nl/image/upload/sql_rqassl.jpg)
 
 ## Design 
 Wireframes were created during the planning phase to establish layout hierarchy and responsive behavior across viewports.
 
 # Wireframes
-|	Landingpage	|	![Landingpage](https://res.cloudinary.com/dj9sie6nl/image/upload/c_auto,h_300,w_300/WF_LANDING_rjnj49.jpg) |
+|	Landingpage	|	![Landingpage](https://res.cloudinary.com/dj9sie6nl/image/upload/WF_LANDING_rjnj49.jpg) |
 | :--- | :--- |
-|	Our Service	|	![Our Service](https://res.cloudinary.com/dj9sie6nl/image/upload/c_auto,h_300,w_300/WF_Service_z0zzbj.jpg) |
-|	Events!	|	![Events](https://res.cloudinary.com/dj9sie6nl/image/upload/c_auto,h_300,w_300/WF_events_gjrofn.jpg) |
-|	Artists	|	![Artists](https://res.cloudinary.com/dj9sie6nl/image/upload/c_auto,h_300,w_300/WF_ARTISTS_lieecv.jpg) |
-|	Login	|	![Login](https://res.cloudinary.com/dj9sie6nl/image/upload/c_auto,h_300,w_300/WF_LOGIN_f4lenf.jpg) |
-|	Signup	|	![SignUp](https://res.cloudinary.com/dj9sie6nl/image/upload/c_auto,h_300,w_300/WF_SIGNUP_utoaqj.jpg) |
-|	404	|	![404](https://res.cloudinary.com/dj9sie6nl/image/upload/c_auto,h_300,w_300/404_pn1w9q.jpg) |
-|	Dashboard	|	![Dashboard](https://res.cloudinary.com/dj9sie6nl/image/upload//c_auto,h_300,w_300/WF_DASHBOARD_tlexl1.jpg) |
-|	Content |	![Content](https://res.cloudinary.com/dj9sie6nl/image/upload/c_auto,h_300,w_300/planning_text_q9xkot.png) |
+|	Our Service	|	![Our Service](https://res.cloudinary.com/dj9sie6nl/image/upload/WF_Service_z0zzbj.jpg) |
+|	Events!	|	![Events](https://res.cloudinary.com/dj9sie6nl/image/upload/WF_events_gjrofn.jpg) |
+|	Artists	|	![Artists](https://res.cloudinary.com/dj9sie6nl/image/upload/WF_ARTISTS_lieecv.jpg) |
+|	Login	|	![Login](https://res.cloudinary.com/dj9sie6nl/image/upload/WF_LOGIN_f4lenf.jpg) |
+|	Signup	|	![SignUp](https://res.cloudinary.com/dj9sie6nl/image/upload/WF_SIGNUP_utoaqj.jpg) |
+|	404	|	![404](https://res.cloudinary.com/dj9sie6nl/image/upload/404_pn1w9q.jpg) |
+|	Dashboard	|	![Dashboard](https://res.cloudinary.com/dj9sie6nl/image/upload/WF_DASHBOARD_tlexl1.jpg) |
+|	Content |	![Content](https://res.cloudinary.com/dj9sie6nl/image/upload/planning_text_q9xkot.png) |
 
 ### Colour Scheme:
-![Color Scheme](https://res.cloudinary.com/dj9sie6nl/image/upload/c_auto,h_300,w_300/ArtBiz_design_e65u8r.jpg)<br>
+![Color Scheme](https://res.cloudinary.com/dj9sie6nl/image/upload/ArtBiz_design_e65u8r.jpg)<br>
 A minimalist, gallery-inspired palette was chosen to let the artwork stand out:
 * **`#212529` (Dark Charcoal):** Used for the navigation bar, footer, and primary text to ensure high contrast and readability.
 * **`#b59780` (Warm Taupe / Sand):** Used for primary headings (`H1`), accent borders, and call-to-action buttons (`btn-artbiz`).
@@ -112,23 +112,23 @@ Stock photography was sourced from **Canva's** free media library. All original 
 
 #### Navigation Bar 
 Dynamically adapts based on authentication state—displaying *Sign Up* and *Sign In* for visitors, and *Dashboard* and *Log Out* for authenticated users. Collapses into a hamburger menu on mobile devices.
-![Overview of Navbar and navlinks](https://res.cloudinary.com/dj9sie6nl/image/upload/c_auto,h_400,w_400/navlinks_whe2qm.jpg)
+![Overview of Navbar and navlinks](https://res.cloudinary.com/dj9sie6nl/image/upload/navlinks_whe2qm.jpg)
 
 #### Landing Page 
 Features a full-width hero section introducing Art Biz's corporate value proposition, curated artwork previews, and clear call-to-action buttons.
-![Landingpage](https://res.cloudinary.com/dj9sie6nl/image/upload/c_auto,h_400,w_400/Landing_site_saadcp.jpg)
+![Landingpage](https://res.cloudinary.com/dj9sie6nl/image/upload/Landing_site_saadcp.jpg)
 
 
 #### Artists & Services Pages
 Allows potential clients to browse available artist and atworks.
-![ArtBiz Artists nad artworks](https://res.cloudinary.com/dj9sie6nl/image/upload/c_auto,h_400,w_400/Landing_site_saadcp.jpg)
-![Services provided from Artbiz](https://res.cloudinary.com/dj9sie6nl/image/upload/c_auto,h_400,w_400//service_site_fiepw5.jpg)
-![Events availible for bookigs](https://res.cloudinary.com/dj9sie6nl/image/upload/c_auto,h_400,w_400/event_site_rojigw.jpg)
+![ArtBiz Artists nad artworks](https://res.cloudinary.com/dj9sie6nl/image/upload/Landing_site_saadcp.jpg)
+![Services provided from Artbiz](https://res.cloudinary.com/dj9sie6nl/image/upload/service_site_fiepw5.jpg)
+![Events availible for bookigs](https://res.cloudinary.com/dj9sie6nl/image/upload/event_site_rojigw.jpg)
 
 
 #### Authentication (`django-allauth`)
 Custom registration flow capturing `first_name`, `last_name`, and `company_name`, alongside secure login, logout, and email verification support.
-![SignUp & Login form](https://res.cloudinary.com/dj9sie6nl/image/upload/c_auto,h_400,w_400/signin_signup_vio7tr.jpg)
+![SignUp & Login form](https://res.cloudinary.com/dj9sie6nl/image/upload/signin_signup_vio7tr.jpg)
 
 #### User Dashboard (Full CRUD)
   - Create: Authenticated users can book new events or consulting sessions.
@@ -136,8 +136,8 @@ Custom registration flow capturing `first_name`, `last_name`, and `company_name`
   - Update: Edit existing bookings or update personal and company profile information (`Edit Profile`).
   - Delete: Cancel bookings via a confirmation modal displaying the cancellation policy, or permanently delete the user account (`Delete Account`) with defensive confirmation prompts.
   - Admin Panel: Customized Django Admin interface displaying company names inline and in the user list overview for streamlined management.
-  ![Dashbord](https://res.cloudinary.com/dj9sie6nl/image/upload/c_auto,h_400,w_400/dashboard_kvwsla.jpg) 
-  ![Modal cancelation policy](https://res.cloudinary.com/dj9sie6nl/image/upload/c_auto,h_400,w_400/booking_changes_f0l16e.jpg) 
+  ![Dashbord](https://res.cloudinary.com/dj9sie6nl/image/upload/dashboard_kvwsla.jpg) 
+  ![Modal cancelation policy](https://res.cloudinary.com/dj9sie6nl/image/upload/booking_changes_f0l16e.jpg) 
   
 
 ### Future Features
@@ -185,7 +185,7 @@ As the project relies on Bootstrap 5's built-in JavaScript bundle rather than ex
 Because Render’s free web services block outbound SMTP ports (ports 25, 465, and 587) to prevent spam, automated verification emails cannot be sent to new users in the deployed environment. To ensure a smooth registration flow without server timeouts, email verification is set to optional and emails are routed to Django's console backend (`console.EmailBackend`).
  ![Test](https://res.cloudinary.com/dj9sie6nl/image/upload/booking_changes_f0l16e.jpg) 
  ![Test & solutions](https://res.cloudinary.com/dj9sie6nl/image/upload/test2_xnq866.jpg) 
- ![Text ](https://res.cloudinary.com/dj9sie6nl/image/uploadtest3_ukrnxi.jpg) 
+ ![Test & solutions page2 ](https://res.cloudinary.com/dj9sie6nl/image/upload/test3_ukrnxi.jpg) 
   
 ## Technologies Used
 
@@ -251,8 +251,12 @@ The site was developed using Git for version control and hosted on GitHub. Chang
   Images, presentations are made in canva.com
   Hero image and image at the welcomepage is taken from canva´s image library.
 
+- Conventional Commits
+  https://www.conventionalcommits.org/
+  Used as a standard for writing clear, structured, and scalable commit messages. 
+
 ### Acknowledgements & Thank You
 I began my studies at **Code Institute** in the autumn of 2023. Along the way, my family and I faced unexpected challenges that required me to put my own health and the well-being of my two sons first. 
 
-I want to extend my deepest gratitude to **Code Institute**, my mentors, and the student support team for their flexibility, encouragement, and for giving me the opportunity to complete my education and reach my goal of becoming a **Full Stack Software Developer**.
+I want to extend my deepest gratitude to **Code Institute**, my mentors Paul Thomas O’Riordan & Rory Patrick Sheridan for their flexibility, encouragement, and for giving me the opportunity to complete my education and reach my goal of becoming a **Full Stack Software Developer**.
 
