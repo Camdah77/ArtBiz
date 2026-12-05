@@ -11,7 +11,7 @@ def service_view(request):
     
 @login_required
 def edit_profile(request):
-    # get_or_create skyddar mot krasch om en gammal användare (t.ex. admin) saknar UserProfile
+   
     profile, created = UserProfile.objects.get_or_create(user=request.user)
 
     if request.method == "POST":
@@ -21,8 +21,8 @@ def edit_profile(request):
         if u_form.is_valid() and p_form.is_valid():
             u_form.save()
             p_form.save()
-            messages.success(request, "Din profil har uppdaterats!")
-            return redirect("dashboard")  # Kontrollera att ditt url-namn för dashboard stämmer
+            messages.success(request, "Your profile has been updated!")
+            return redirect("dashboard") 
     else:
         u_form = UserUpdateForm(instance=request.user)
         p_form = ProfileUpdateForm(instance=profile)
@@ -38,9 +38,9 @@ def edit_profile(request):
 def delete_account(request):
     if request.method == "POST":
         user = request.user
-        logout(request)  # Logga ut användaren först
-        user.delete()  # Raderar både User och kopplad UserProfile (tack vare on_delete=CASCADE)
-        messages.success(request, "Ditt konto och all tillhörande data har raderats.")
-        return redirect("home")  # Byt till namnet på din startsida (t.ex. 'home' eller 'index')
+        logout(request)  
+        user.delete()  
+        messages.success(request, "Your account and all associated data have been deleted.")
+        return redirect("home") 
 
     return render(request, "subscriptions/delete_account.html")
