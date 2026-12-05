@@ -121,9 +121,9 @@ Features a full-width hero section introducing Art Biz's corporate value proposi
 
 #### Artists & Services Pages
 Allows potential clients to browse available artist and atworks.
-![ArtBiz Artists nad artworks](https://res.cloudinary.com/dj9sie6nl/image/upload/Landing_site_saadcp.jpg)
-![Services provided from Artbiz](https://res.cloudinary.com/dj9sie6nl/image/upload/service_site_fiepw5.jpg)
-![Events availible for bookigs](https://res.cloudinary.com/dj9sie6nl/image/upload/event_site_rojigw.jpg)
+![ArtBiz Artists nad artworks](https://res.cloudinary.com/dj9sie6nl/image/upload/v1794666866/artists_site_biexvm.jpg)
+![Services provided from Artbiz](https://res.cloudinary.com/dj9sie6nl/image/upload/v1794899585/service_site_fiepw5.jpg)
+![Events availible for bookigs](https://res.cloudinary.com/dj9sie6nl/image/upload/v1794666845/event_site_rojigw.jpg)
 
 
 #### Authentication (`django-allauth`)
