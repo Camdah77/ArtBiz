@@ -169,7 +169,7 @@ All features, forms, and user permissions were manually tested across desktop an
 * **HTML:** Validated via W3C Markup Validator — *"Document checking complete. No errors or warnings to show."*
 * **CSS:** Validated via W3C Jigsaw CSS Validator — *"No error found."*
 * **Python (PEP8):** Checked via CI Python Linter — *"All clear, no errors found."*
-* **Lighthouse:** *(INSERT MY IMAGE).*
+* **Google PageSpeed Insights (powered by Lighthouse)Lighthouse:** was used to evaluate performance, accessibility, best practices, and SEO on the live Render deployment, ensuring accurate, consistent results unaffected by local browser extensions or cached sessions."
 * **JSHint / ESLint:**  *"No error found."*
 * **Interactive Components:** Verified that the responsive mobile navigation toggle (hamburger menu), confirmation modals (for deleting bookings and accounts), and dismissible Django alert messages trigger and close smoothly without layout shifts.
 * **Console Verification:** Inspected Chrome DevTools Console across all views and user actions to confirm zero JavaScript errors or failed resource loads.
