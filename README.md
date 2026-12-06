@@ -208,8 +208,7 @@ All features, forms, and user permissions were manually tested across desktop an
 | Subscriptions | views | ![CI Python Linter validation-app:Subscription; file:views](hhttps://res.cloudinary.com/dj9sie6nl/image/upload/v1796541915/sub___views_a7le1y.jpg) |
 
 
-* **Google PageSpeed Insights (powered by Lighthouse)Lighthouse:** was used to evaluate performance, accessibility, best practices, and SEO on the live Render deployment, ensuring accurate, consistent results unaffected by local browser extensions or cached sessions."
-* **JSHint / ESLint:**  *"No error found."*
+* **Google PageSpeed Insights (powered by Lighthouse):** was used to evaluate performance, accessibility, best practices, and SEO on the live Render deployment, ensuring accurate, consistent results unaffected by local browser extensions or cached sessions."
 
 #### JSHint / ESLint  (Validated via JSHint)
 
