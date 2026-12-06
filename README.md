@@ -326,6 +326,10 @@ The site was developed using Git for version control and hosted on GitHub. Chang
   https://www.w3schools.com/
   Useful tutorials with flexbox, css and styling of ste site.
 
+- Code Institute LMS
+  https://codeinstitute.net/
+  Learning material, Inspiration and useful tutorials
+
 - Codepen
   https://codepen.io/
   Useful inspiration and tutorials from user. 
