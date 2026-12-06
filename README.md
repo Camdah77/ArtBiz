@@ -191,8 +191,7 @@ All features, forms, and user permissions were manually tested across desktop an
 | Artists | forms | y |
 | Artists | models | y  |
 | Artists | views | y  |
-| Bookings | admin |  |
-| Bookings | forms |  |
+| Bookings | forms | y |
 | Bookings | models |  |
 | Bookings | tests |  |
 | Bookings | urls |  |
