@@ -8,8 +8,10 @@ from .forms import BookingForm
 @login_required
 def dashboard(request):
     """Show user's bookings"""
-    user_bookings = Booking.objects.filter(user=request.user).order_by('-booking_date')
-    
+    user_bookings = Booking.objects.filter(
+        user=request.user
+    ).order_by('-booking_date')
+
     context = {
         'bookings': user_bookings,
     }
@@ -37,7 +39,11 @@ def book_service(request, service_id):
             booking.user = request.user
             booking.service = service
             booking.save()
-            messages.success(request, f'Thank you! Your booking request for "{service.title}" has been received.')
+            messages.success(
+                request,
+                f'Thank you! Your booking request for "{service.title}" '
+                'has been received.'
+            )
             return redirect('dashboard')
     else:
         form = BookingForm()
@@ -48,6 +54,7 @@ def book_service(request, service_id):
     }
     return render(request, 'book_service.html', context)
 
+
 @login_required
 def edit_booking(request, booking_id):
     """Allow logged-in users to edit their own booking"""
@@ -57,7 +64,10 @@ def edit_booking(request, booking_id):
         form = BookingForm(request.POST, instance=booking)
         if form.is_valid():
             form.save()
-            messages.success(request, f'Your booking for "{booking.service.title}" has been updated.')
+            messages.success(
+                request,
+                f'Your booking for "{booking.service.title}" has been updated.'
+            )
             return redirect('dashboard')
     else:
         form = BookingForm(instance=booking)
@@ -78,7 +88,10 @@ def delete_booking(request, booking_id):
     if request.method == 'POST':
         service_title = booking.service.title
         booking.delete()
-        messages.success(request, f'Your booking for "{service_title}" has been cancelled.')
+        messages.success(
+            request,
+            f'Your booking for "{service_title}" has been cancelled.'
+        )
         return redirect('dashboard')
 
     context = {
