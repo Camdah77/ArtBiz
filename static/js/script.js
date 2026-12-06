@@ -1,3 +1,6 @@
+/* jshint esversion: 6 */
+/* global bootstrap */
+
 /* Auto-dismiss Bootstrap alert messages after 4 seconds */
 document.addEventListener('DOMContentLoaded', function () {
     setTimeout(function () {
