@@ -6,7 +6,6 @@ from .forms import UserUpdateForm, ProfileUpdateForm
 from .models import UserProfile
 
 def service_view(request):
-    """Displays an overview of what ArtBiz offers"""
     return render(request, 'services.html')
     
 @login_required
