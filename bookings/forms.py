@@ -40,6 +40,7 @@ class BookingForm(forms.ModelForm):
         booking_date = self.cleaned_data.get('booking_date')
         if booking_date and booking_date < timezone.now():
             raise forms.ValidationError(
-                "You cannot book a date and time in the past. Please select a future date."
+                'You cannot book a date and time in the past'
+                'Please select a future date.'
             )
         return booking_date
