@@ -1,6 +1,13 @@
 # ART BIZ
-![Logotype](/static/images/ArtBizLogo.png)<br>
+
 Art Biz is a fictitious B2B art consulting and event booking platform, created as part of the Full Stack Software Development program at Code Institute.
+
+[View the live project on Render](https://artbiz-er1y.onrender.com/)
+
+![ArtBiz Responsive Screens](https://res.cloudinary.com/dj9sie6nl/image/upload/v1796547390/artbiz_responsive_h4xjpk.jpg)
+
+<img src="/static/images/ArtBizLogo.png" alt="Art Biz Logotype" width="200">
+
 
 ## Table of Contents
 + [UX](#ux)
@@ -187,22 +194,20 @@ All features, forms, and user permissions were manually tested across desktop an
 
 | App | File | Result |
 | :--- | :--- | :---|
-| Artists | admin | y |
-| Artists | forms | y |
-| Artists | models | y  |
-| Artists | views | y  |
-| Bookings | forms | y |
-| Bookings | models | y |
-| Bookings | tests | y |
-| Bookings | views |y  |
-| Subscriptions | admin | y |
-| Subscriptions | forms |y  |
-| Subscriptions | models |  |
-| Subscriptions | tests |  |
-| Subscriptions | urls |  |
-| Subscriptions | views |  |
+| Artists | admin | ![CI Python Linter validation- app:Artists; file:admin](https://res.cloudinary.com/dj9sie6nl/image/upload/v1796541915/Artists___admin_llbqrr.jpg) |
+| Artists | forms | ![CI Python Linter validation-app:Artists; file:forms](https://res.cloudinary.com/dj9sie6nl/image/upload/v1796541915/Artists___forms_b4lf25.jpg) |
+| Artists | models |![CI Python Linter validation-app:Artists; file:models](https://res.cloudinary.com/dj9sie6nl/image/upload/v1796541915/Artists___models_vvyzhz.jpg) |
+| Artists | views | ![CI Python Linter validation-app:Artists; file:views](https://res.cloudinary.com/dj9sie6nl/image/upload/v1796541915/Artists___views_fmxa6j.jpg) |
+| Bookings | forms | ![CI Python Linter validation-app:Bookings; file:forms](https://res.cloudinary.com/dj9sie6nl/image/upload/v1796541915/bookings___forms_nynqlu.jpg) |
+| Bookings | models | ![CI Python Linter validation-app:Bookings; file:models](https://res.cloudinary.com/dj9sie6nl/image/upload/v1796541915/sub__models_urknbe.jpg) |
+| Bookings | tests |![CI Python Linter validation-app:Bookings; file:tests](https://res.cloudinary.com/dj9sie6nl/image/upload/v1796541916/bookings___tests_x8is8g.jpg) |
+| Bookings | views |![CI Python Linter validation-app:Bookings; file:views](https://res.cloudinary.com/dj9sie6nl/image/upload/v1796541915/bookings___view_vuxf6m.jpg) |
+| Subscriptions | admin | ![CI Python Linter validation-app:Subscription; file:admin](https://res.cloudinary.com/dj9sie6nl/image/upload/v1796541915/sub___admin_uk7zay.jpg) |
+| Subscriptions | forms |![CI Python Linter validation-app:Subscription; file:forms](https://res.cloudinary.com/dj9sie6nl/image/upload/v1796541915/sub___forms_ovq9bq.jpg) |
+| Subscriptions | models | ![CI Python Linter validation-app:Subscription; file:models](https://res.cloudinary.com/dj9sie6nl/image/upload/v1796541915/sub__models_urknbe.jpg) |
+| Subscriptions | views | ![CI Python Linter validation-app:Subscription; file:views](hhttps://res.cloudinary.com/dj9sie6nl/image/upload/v1796541915/sub___views_a7le1y.jpg) |
 
-* **Python (PEP8):** Checked via CI Python Linter — *"All clear, no errors found."*
+
 * **Google PageSpeed Insights (powered by Lighthouse)Lighthouse:** was used to evaluate performance, accessibility, best practices, and SEO on the live Render deployment, ensuring accurate, consistent results unaffected by local browser extensions or cached sessions."
 * **JSHint / ESLint:**  *"No error found."*
 * **Interactive Components:** Verified that the responsive mobile navigation toggle (hamburger menu), confirmation modals (for deleting bookings and accounts), and dismissible Django alert messages trigger and close smoothly without layout shifts.
