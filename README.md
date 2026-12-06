@@ -195,8 +195,8 @@ All features, forms, and user permissions were manually tested across desktop an
 | Bookings | models | y |
 | Bookings | tests | y |
 | Bookings | views |y  |
-| Subscriptions | admin |  |
-| Subscriptions | forms |  |
+| Subscriptions | admin | y |
+| Subscriptions | forms |y  |
 | Subscriptions | models |  |
 | Subscriptions | tests |  |
 | Subscriptions | urls |  |

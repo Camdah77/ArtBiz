@@ -26,6 +26,7 @@ class CustomSignupForm(SignupForm):
         )
         return user
 
+
 class UserUpdateForm(forms.ModelForm):
     email = forms.EmailField(required=True, label="Email")
 
