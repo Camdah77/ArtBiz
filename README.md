@@ -208,7 +208,18 @@ All features, forms, and user permissions were manually tested across desktop an
 | Subscriptions | views | ![CI Python Linter validation-app:Subscription; file:views](hhttps://res.cloudinary.com/dj9sie6nl/image/upload/v1796541915/sub___views_a7le1y.jpg) |
 
 
-* **Google PageSpeed Insights (powered by Lighthouse):** was used to evaluate performance, accessibility, best practices, and SEO on the live Render deployment, ensuring accurate, consistent results unaffected by local browser extensions or cached sessions."
+* **Google PageSpeed Insights (powered by Lighthouse):** was used to evaluate performance, accessibility, best practices, and SEO on the live Render deployment, ensuring accurate, consistent results unaffected by local | Page | Screen | Result |
+| :--- | :--- | :---|
+| Landing | Desktop | ![PageSpeed Insights Validation, Landing page, Desktop](https://res.cloudinary.com/dj9sie6nl/image/upload/v1796552279/pagespeed1_x1kxea.jpg) |
+| Landing | Mobile | ![PageSpeed Insight Validation, Landing page, Mobile](https://res.cloudinary.com/dj9sie6nl/image/upload/v1796552281/pagespeed1B_yatrwv.jpg) |
+| Service | Desktop | ![PageSpeed Insight Validation, Service page, Desktop](https://res.cloudinary.com/dj9sie6nl/image/upload/v1796552282/pagespeed2_znykcx.jpg) |
+| Service | Mobile | ![PageSpeed Insight Validation, Service page, Mobile](https://res.cloudinary.com/dj9sie6nl/image/upload/v1796552272/pagespeed2B_zozxch.jpg) |
+| Events | Desktop | ![PageSpeed Insight Validation, Event page, Desktop](https://res.cloudinary.com/dj9sie6nl/image/upload/v1796552272/pagespeed3_zznn1e.jpg) |
+| Events | Mobile | ![PageSpeed Insight Validation, Event page, Mobile](https://res.cloudinary.com/dj9sie6nl/image/upload/v1796552275/pagespeed3B_as1g8v.jpg) |
+| Artists | Desktop | ![PageSpeed Insight Validation, Service page, Desktop](https://res.cloudinary.com/dj9sie6nl/image/upload/v1796552276/pagespeed4_ybzbp6.jpg) |
+| Artists | Mobile | ![PageSpeed Insight Validation, Service page, Mobile](https://res.cloudinary.com/dj9sie6nl/image/upload/v1796552277/pagespeed4B_somtpw.jpg) |
+
+"Note: Mobile performance scores on dynamic pages (such as Artists and Events) reflect high-resolution artwork uploaded via the database. All pages achieve 95–100 across Accessibility, Best Practices, and SEO."
 
 #### JSHint / ESLint  (Validated via JSHint)
 
