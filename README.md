@@ -210,6 +210,14 @@ All features, forms, and user permissions were manually tested across desktop an
 
 * **Google PageSpeed Insights (powered by Lighthouse)Lighthouse:** was used to evaluate performance, accessibility, best practices, and SEO on the live Render deployment, ensuring accurate, consistent results unaffected by local browser extensions or cached sessions."
 * **JSHint / ESLint:**  *"No error found."*
+
+#### JSHint / ESLint  (Validated via JSHint)
+
+| File | Validation Result |
+| :--- | :--- |
+| Script.js | ![Javascript validation via JsHint](https://res.cloudinary.com/dj9sie6nl/image/upload/v1796548381/jshint_xukhab.jpg) |
+
+
 * **Interactive Components:** Verified that the responsive mobile navigation toggle (hamburger menu), confirmation modals (for deleting bookings and accounts), and dismissible Django alert messages trigger and close smoothly without layout shifts.
 * **Console Verification:** Inspected Chrome DevTools Console across all views and user actions to confirm zero JavaScript errors or failed resource loads.
 
